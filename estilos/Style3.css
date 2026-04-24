@@ -1,0 +1,39 @@
+.conten{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto auto auto auto auto;
+    grid-template-areas: 
+        "menu menu menu"
+        "car1 car2 car3"  
+        "car4 car5 car6" 
+        "car7 car8 car9" 
+        "pie pie pie";
+    gap: 15px;
+    padding: 10px;
+}
+
+/* MENU */
+.menu{
+    grid-area: menu;
+    background-color: #198754;
+}
+
+/* CARDS */
+.card{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card img{
+    height: 180px;
+    object-fit: cover;
+}
+
+/* PIE */
+.pie{
+    grid-area: pie;
+    background-color: #198754;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

@@ -1,0 +1,91 @@
+body{
+    background-color: #f5f5f5;
+    font-family: Arial, sans-serif;
+}
+
+
+.content{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: auto 350px 200px auto;
+    grid-template-areas: 
+        "menu menu menu menu"
+        "carrusel carrusel carrusel inf"
+        "imag1 imag2 imag3 inf" 
+        "pie pie pie pie";
+    gap: 10px;
+    padding: 10px;
+}
+.carrusel .carousel-item img{
+    width: 100%;
+    height: 350px;
+    object-fit: contain;
+}
+
+
+.menu{
+    grid-area: menu;
+}
+
+.menu .navbar{
+    background-color: #22ab6b; 
+}
+
+
+.carrusel{
+    grid-area: carrusel;
+    background-color: white;
+}
+
+.carrusel img{
+    height: 350px;
+    object-fit: cover;
+}
+
+
+.inf{
+    grid-area: inf;
+    background-color: white;
+    padding: 10px;
+}
+
+.imag1, .imag2, .imag3{
+    background-size: cover;
+    background-position: center;
+}
+
+
+.imag1{
+    grid-area: imag1;
+    background-color: #dc3545; 
+}
+
+.imag2{
+    grid-area: imag2;
+    background-color: #0d6efd; 
+}
+
+.imag3{
+    grid-area: imag3;
+    background-color: #6f42c1; 
+}
+
+
+.pie{
+    grid-area: pie;
+    background-color: #198754;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+
+h1{
+    font-size: 24px;
+    margin: 0;
+}
+
+
+.navbar-brand, .nav-link{
+    color: white !important;
+}

@@ -1,0 +1,36 @@
+.content{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+        "menu menu"
+        "formulario info"
+        "pie pie";
+    gap: 10px;
+    padding: 10px;
+}
+
+.menu{
+    grid-area: menu;
+    background-color: #198754;
+}
+
+.formulario{
+    grid-area: formulario;
+}
+
+.info{
+    grid-area: info;
+}
+
+.card{
+    border-radius: 10px;
+}
+
+.pie{
+    grid-area: pie;
+    background-color: #198754;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

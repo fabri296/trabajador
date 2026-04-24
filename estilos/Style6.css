@@ -1,0 +1,39 @@
+.content{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+        "menu menu"
+        "imagen info"
+        "pie pie";
+    gap: 10px;
+    padding: 10px;
+}
+
+.menu{
+    grid-area: menu;
+    background-color: #198754;
+}
+
+.imagen{
+    grid-area: imagen;
+}
+
+.info{
+    grid-area: info;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.card{
+    border-radius: 10px;
+}
+
+.pie{
+    grid-area: pie;
+    background-color: #198754;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

@@ -1,0 +1,43 @@
+.content{
+    display: grid;
+    gap: 10px;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto auto auto auto auto auto;
+    grid-template-areas:
+        "menu1 menu1 menu1"
+        "carru carru imag1"
+        "carru carru imag2"
+        "imag3 imag4 imag5"
+        "imag6 imag7 imag8"
+        "pie pie pie";
+}
+
+/* MENU */
+.menu1{
+    grid-area: menu1;
+    background-color: #198754;
+}
+
+/* CARRUSEL */
+.carru{
+    grid-area: carru;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* IMÁGENES */
+.imag1, .imag2, .imag3, .imag4, .imag5, .imag6, .imag7, .imag8{
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+}
+
+/* PIE */
+.pie{
+    grid-area: pie;
+    background-color: #198754;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
